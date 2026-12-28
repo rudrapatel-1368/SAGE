@@ -17,5 +17,5 @@ for i in range(steps):
     y = y + vy*dt
     
 
-print(x, y) #0.9999265199771726 0.009361057497866894 i.e came back
-print(m.sqrt(x**2 + y**2)) #0.99997033693562 so the distance is 1AU 
+print(x, y) #0.9953200738761039 0.09347524716174099 after 10 years, i.e came back close to the start
+print(m.sqrt(x**2 + y**2)) #0.9996997905834939 so the distance is still 1AU
